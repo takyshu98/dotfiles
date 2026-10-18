@@ -12,8 +12,8 @@
   "permissions": {
     "allow": [
       "Bash",
-      "Edit",
       "Read",
+      "Edit",
       "Write",
       "WebFetch(domain:code.claude.com)",
       "WebFetch(domain:docs.claude.com)",
@@ -138,7 +138,7 @@
       "~/.agents"
     ]
   },
-  "model": "sonnet",
+  "model": "opus",
   "enabledMcpjsonServers": [
     "linear-server",
     "context7",
@@ -164,7 +164,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python3 \"$HOME/.claude/hooks/restrict-cwd.py\"",
+            "command": "/usr/bin/python3 \"$HOME/.claude/hooks/restrict-cwd.py\"",
             "timeout": 5
           }
         ]
@@ -174,7 +174,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python3 \"$HOME/.claude/hooks/restrict-write-path.py\"",
+            "command": "/usr/bin/python3 \"$HOME/.claude/hooks/restrict-write-path.py\"",
             "timeout": 5
           }
         ]
@@ -271,10 +271,6 @@
     },
     "credentials": {
       "files": [
-        {
-          "path": "~/.local/state/.zsh_history",
-          "mode": "deny"
-        },
         {
           "path": "~/.local/share/uv/credentials",
           "mode": "deny"
