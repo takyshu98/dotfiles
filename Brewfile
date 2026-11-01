@@ -70,7 +70,7 @@ cask "chatgpt"
 cask "claude"
 cask "clipy"
 #cask "cmux"
-cask "codex-app"
+#cask "codex-app"
 cask "cursor"
 cask "dbeaver-community"
 cask "docker-desktop", args: { appdir: "/Applications" }
@@ -81,8 +81,9 @@ cask "ghostty"
 cask "google-chrome", args: { appdir: "/Applications" }
 cask "google-drive"
 cask "google-japanese-ime", args: { appdir: "/Applications" }
+cask "grok-bot"
 cask "homerow"
-cask "insomnia"
+#cask "insomnia"
 #cask "intellij-idea-ce"
 cask "iterm2", args: { appdir: "/Applications" }
 cask "karabiner-elements", args: { appdir: "/Applications" }    # for US keybord language switching
