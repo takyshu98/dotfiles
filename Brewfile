@@ -8,6 +8,7 @@ tap "homebrew/bundle"
 tap "nikitabobko/tap" # for aerospace
 tap "felixkratz/formulae" # for borders
 tap "jannis-baum/tap", trusted: { formula: "vivify" }
+tap "deepanshumishraa/tap" # for leaf
 
 # configuration manager
 brew "mackup"
@@ -59,6 +60,7 @@ brew "yq"
 brew "zoxide"
 brew "felixkratz/formulae/borders"
 brew "jannis-baum/tap/vivify"
+brew "deepanshumishraa/tap/leaf"
 
 # gui
 cask "1password", args: { appdir: "/Applications" }
