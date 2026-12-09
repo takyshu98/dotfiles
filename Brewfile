@@ -8,7 +8,7 @@ tap "homebrew/bundle"
 tap "nikitabobko/tap" # for aerospace
 tap "felixkratz/formulae" # for borders
 tap "jannis-baum/tap", trusted: { formula: "vivify" }
-tap "deepanshumishraa/tap" # for leaf
+tap "deepanshumishraa/tap", trusted: true # for leaf
 
 # configuration manager
 brew "mackup"
